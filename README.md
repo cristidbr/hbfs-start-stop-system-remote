@@ -45,7 +45,7 @@ The original design used two AA batteries. Since two standard AA batteries
 only sum up to 3V when brand new, there were not enough volts to push the 
 infrared emitters very high. There were not enough amps as well, and the 
 design used an electrolytic cap to overcome the high internal battery 
-resistance limitations.
+resistance limitation.
 
 ## Part Numbers
 
