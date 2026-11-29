@@ -1,0 +1,37 @@
+Reference;Qty;Value;P/N;DNP;Footprint;URL;Datasheet
+BT1;1;;;;616-0640:616-0640;;
+BT2;1;;;;AKY0185:AKY0185;;
+BT3;1;2479;;;2479:BAT_2479;;
+C1,C2,C3,C4,C12,C15,C17,C19,C21,C23,C25,C27;12;1u;;;Capacitor_SMD:C_0603_1608Metric;;
+C5,C6,C8,C10,C11;5;100n;;;Capacitor_SMD:C_0603_1608Metric;;
+C7,C9,C13,C14,C16,C18,C20,C22,C24,C26;10;22u;;;Capacitor_SMD:C_0805_2012Metric;;
+CN1;1;DNP;;;Connector_PinHeader_2.54mm:PinHeader_1x07_P2.54mm_Vertical;;
+CN2;1;216990-0001;;;216990-0001:2169900001;;https://www.molex.com/pdm_docs/sd/2169900001_sd.pdf
+CN3;1;S2B-PH-SM4-TB;;;S2B_PH_SM4_TB:JST_S2B-PH-SM4-TB;;https://s3.amazonaws.com/snapeda/datasheet/S2B-PH-SM4-TB_JST.pdf
+D1;1;IN-P281ASGHIR;;;P281A:LED_IN-P281ASGHIR;;IN-P281ASGHIR
+D2,D3,D5;3;LED;;;LED_SMD:LED_0603_1608Metric;;
+D4;1;VSMY2943SL;;;VSMY2943SL:DIO_VSMY2943SL;;https://s3.amazonaws.com/snapeda/datasheet/VSMY2943SL_Vishay_Semiconductor_Opto_Division.pdf
+H1,H2,H3,H4,H5,H6;6;9774010151R;;;9774010151R:9774010151R;;https://www.we-online.com/catalog/datasheet/9774010151R.pdf
+LED1,LED4;2;SK6805-E-J;;;4492:LED_4492;;https://cdn-shop.adafruit.com/product-files/4492/Datasheet.pdf
+LED2,LED3;2;LTRBR37G-4R4S-0125-0;;;LTRBR37G-4R4S-0125-0:LTRBR37G4R4S01250;;https://dammedia.osram.info/media/resource/hires/osram-dam-24639129/LTRB%20R37G_EN.pdf
+LED5,LED6;2;SFH 47267AS A01;;;SFH4718A:LED_SFH 4718A_AOS;;SFH 4718A
+Q1,Q2,Q3;3;SI3415-TP;;;SI3415-TP:SOT95P237X125-3N;;https://www.mccsemi.com/pdf/Products/SI3415(SOT-23).pdf
+R1,R2;2;DNP;;;Resistor_SMD:R_0603_1608Metric;;
+R3,R4,R6,R7;4;10 1/2W;;;Resistor_SMD:R_0805_2012Metric;;
+R5,R14;2;0;;;Resistor_SMD:R_0603_1608Metric;;
+R8;1;27k;;;Resistor_SMD:R_0603_1608Metric;;
+R9;1;600;;;Resistor_SMD:R_0603_1608Metric;;
+R10,R11,R12,R13,R17,R18,R27,R28;8;1k;;;Resistor_SMD:R_0603_1608Metric;;
+R15,R19,R29;3;100k;;;Resistor_SMD:R_0603_1608Metric;;
+R16,R21,R22,R25,R26;5;10k;;;Resistor_SMD:R_0603_1608Metric;;
+R20;1;100k;;;Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder;;
+R23,R24;2;1 1/2W;;;Resistor_SMD:R_0805_2012Metric;;
+SC1;1;ADCM-S05R5SA106RB;;;ADCM-S05R5SA106RB:ADCMS05R5SA106RB;;
+SW1;1;416131160805;;;416131160805:416131160805;;
+SW2,SW3;2;SW_Push;;;Cherry_ULP:Cherry_ULP_SMD;;
+SW4;1;USLPT2616CT2TR;;;USLPT2616CT2TR:USLPT2616CT2TR;;https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=2337224-1&DocType=Data%20Sheet&DocLang=English&PartCntxt=2337224-1&DocFormat=pdf
+U1;1;STLQ020PU33R;;;STLQ020PU33R:SON50P200X200X95-7N;;https://snapeda.s3.us-east-1.amazonaws.com/datasheet/STLQ020_REV4.pdf
+U2;1;TSOP57238TT1;;;TSOP57238TT1:TSOP57238TT1;;http://www.vishay.com/docs/82434/tsop572.pdf
+U3;1;BQ25170DSGR;;;BQ25170DSGR:SON50P200X200X80-9N;;
+U4;1;AT42QT1011-MAHR;;;AT42011QT:UDFN8_2X2_MCH;;AT42QT1011-MAHR
+U5;1;STM32L052K6U6;;;STM32L052K6U6:QFN50P500X500X60-33N-D;;https://www.st.com/resource/en/datasheet/stm32l052c6.pdf

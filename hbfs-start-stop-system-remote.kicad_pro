@@ -268,7 +268,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "v0.9.0"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -288,7 +288,132 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [],
+    "erc_exclusions": [
+      [
+        "isolated_pin_label|2692400|368300|a11d051f-3b81-43ea-9c1c-f7a42058e7e1|00000000-0000-0000-0000-000000000000|/93a3b8c3-481e-4fce-b934-c547866c05dc||",
+        ""
+      ],
+      [
+        "pin_not_connected|1727200|2070100|035dce39-b19b-49fc-9c07-9721bab992e4|00000000-0000-0000-0000-000000000000|/93a3b8c3-481e-4fce-b934-c547866c05dc|/93a3b8c3-481e-4fce-b934-c547866c05dc|",
+        ""
+      ],
+      [
+        "pin_not_connected|279400|1511300|324bf813-a45e-4ef2-ae4d-25762012de43|00000000-0000-0000-0000-000000000000|/93a3b8c3-481e-4fce-b934-c547866c05dc|/93a3b8c3-481e-4fce-b934-c547866c05dc|",
+        ""
+      ],
+      [
+        "pin_not_connected|279400|1536700|6747ba01-46a1-4bae-b80e-55251776a62d|00000000-0000-0000-0000-000000000000|/93a3b8c3-481e-4fce-b934-c547866c05dc|/93a3b8c3-481e-4fce-b934-c547866c05dc|",
+        ""
+      ],
+      [
+        "pin_not_connected|304800|1600200|cd9bbcc6-3103-4d63-8628-541c1ae091f5|00000000-0000-0000-0000-000000000000|/93a3b8c3-481e-4fce-b934-c547866c05dc|/93a3b8c3-481e-4fce-b934-c547866c05dc|",
+        ""
+      ],
+      [
+        "pin_not_connected|304800|1676400|1aa16b97-b075-4bcb-a20a-012ee9f97ac8|00000000-0000-0000-0000-000000000000|/93a3b8c3-481e-4fce-b934-c547866c05dc|/93a3b8c3-481e-4fce-b934-c547866c05dc|",
+        ""
+      ],
+      [
+        "pin_not_connected|635000|1511300|ca01b148-7fb6-43ed-90f9-b5161b50f670|00000000-0000-0000-0000-000000000000|/93a3b8c3-481e-4fce-b934-c547866c05dc|/93a3b8c3-481e-4fce-b934-c547866c05dc|",
+        ""
+      ],
+      [
+        "pin_not_connected|635000|1536700|0f03822d-c4b9-4287-a165-7de793797d21|00000000-0000-0000-0000-000000000000|/93a3b8c3-481e-4fce-b934-c547866c05dc|/93a3b8c3-481e-4fce-b934-c547866c05dc|",
+        ""
+      ],
+      [
+        "pin_not_connected|635000|1549400|e0d66c06-b4dd-4930-86ee-cae2c98aadd0|00000000-0000-0000-0000-000000000000|/93a3b8c3-481e-4fce-b934-c547866c05dc|/93a3b8c3-481e-4fce-b934-c547866c05dc|",
+        ""
+      ],
+      [
+        "pin_not_connected|635000|1625600|34bcab83-9cc2-4643-bed2-40593ec4ecf7|00000000-0000-0000-0000-000000000000|/93a3b8c3-481e-4fce-b934-c547866c05dc|/93a3b8c3-481e-4fce-b934-c547866c05dc|",
+        ""
+      ],
+      [
+        "pin_to_pin|1739900|292100|dc57458a-cb71-48dc-8ade-11bcf4b3a742|d6fe472a-da42-4cc7-bf2c-c6f6c8a1eb7e|/93a3b8c3-481e-4fce-b934-c547866c05dc|/93a3b8c3-481e-4fce-b934-c547866c05dc|/93a3b8c3-481e-4fce-b934-c547866c05dc",
+        ""
+      ],
+      [
+        "pin_to_pin|1955800|1079500|0d61cd22-378c-4db9-bfeb-e7161890acac|eec01d15-7573-4c1c-84f2-72d71a05d2d7|/93a3b8c3-481e-4fce-b934-c547866c05dc|/93a3b8c3-481e-4fce-b934-c547866c05dc|/93a3b8c3-481e-4fce-b934-c547866c05dc",
+        ""
+      ],
+      [
+        "pin_to_pin|2057400|1079500|cd57844a-cb1c-4b4d-b72c-97160e430136|382fabc2-baec-4af1-99f4-21b6958a1ec4|/93a3b8c3-481e-4fce-b934-c547866c05dc|/93a3b8c3-481e-4fce-b934-c547866c05dc|/93a3b8c3-481e-4fce-b934-c547866c05dc",
+        ""
+      ],
+      [
+        "pin_to_pin|2260600|1574800|71f4628e-95d6-473f-b899-e59671ef1163|a0b1700e-15c8-486c-b552-568fac36fa91|/93a3b8c3-481e-4fce-b934-c547866c05dc|/93a3b8c3-481e-4fce-b934-c547866c05dc|/93a3b8c3-481e-4fce-b934-c547866c05dc",
+        ""
+      ],
+      [
+        "pin_to_pin|2260600|1727200|0bccb383-66a1-4848-a082-a2806e9e3947|030212a6-9b7b-4f25-8a6b-f792003bc84f|/93a3b8c3-481e-4fce-b934-c547866c05dc|/93a3b8c3-481e-4fce-b934-c547866c05dc|/93a3b8c3-481e-4fce-b934-c547866c05dc",
+        ""
+      ],
+      [
+        "pin_to_pin|2362200|1574800|114957f9-31ef-4990-908d-39bb6a90fa37|f8703b92-8e1d-410d-aa6a-cb59f8805154|/93a3b8c3-481e-4fce-b934-c547866c05dc|/93a3b8c3-481e-4fce-b934-c547866c05dc|/93a3b8c3-481e-4fce-b934-c547866c05dc",
+        ""
+      ],
+      [
+        "pin_to_pin|2362200|1727200|f8703b92-8e1d-410d-aa6a-cb59f8805154|33992361-dd3b-46bf-ac94-545bdbd5b051|/93a3b8c3-481e-4fce-b934-c547866c05dc|/93a3b8c3-481e-4fce-b934-c547866c05dc|/93a3b8c3-481e-4fce-b934-c547866c05dc",
+        ""
+      ],
+      [
+        "pin_to_pin|241300|292100|d6fe472a-da42-4cc7-bf2c-c6f6c8a1eb7e|245dcd10-5dd0-4aec-8e0a-00c90ad07737|/93a3b8c3-481e-4fce-b934-c547866c05dc|/93a3b8c3-481e-4fce-b934-c547866c05dc|/93a3b8c3-481e-4fce-b934-c547866c05dc",
+        ""
+      ],
+      [
+        "pin_to_pin|241300|317500|e83a27eb-a4e0-4e5f-8544-a4e4431d8845|bcfe570a-fcae-4b2c-b9e2-3a2407fb65c1|/93a3b8c3-481e-4fce-b934-c547866c05dc|/93a3b8c3-481e-4fce-b934-c547866c05dc|/93a3b8c3-481e-4fce-b934-c547866c05dc",
+        ""
+      ],
+      [
+        "pin_to_pin|2895600|368300|6a429cd3-cbc3-4b67-b070-8c50fa8fd49a|cd3c9b32-e553-45d0-9869-6c0cf98538a6|/93a3b8c3-481e-4fce-b934-c547866c05dc|/93a3b8c3-481e-4fce-b934-c547866c05dc|/93a3b8c3-481e-4fce-b934-c547866c05dc",
+        ""
+      ],
+      [
+        "pin_to_pin|2895600|444500|b8e1cbeb-4d92-4cb6-8344-d6096994d90b|bcfe570a-fcae-4b2c-b9e2-3a2407fb65c1|/93a3b8c3-481e-4fce-b934-c547866c05dc|/93a3b8c3-481e-4fce-b934-c547866c05dc|/93a3b8c3-481e-4fce-b934-c547866c05dc",
+        ""
+      ],
+      [
+        "pin_to_pin|3403600|368300|94001df8-efcf-4ea8-97f7-4ee6bdc8bc12|eeb79a11-6f9f-470a-9228-63e25a118554|/93a3b8c3-481e-4fce-b934-c547866c05dc|/93a3b8c3-481e-4fce-b934-c547866c05dc|/93a3b8c3-481e-4fce-b934-c547866c05dc",
+        ""
+      ],
+      [
+        "pin_to_pin|3403600|393700|83adbde5-4c78-4e79-8b39-a95c9a589e4b|61153b6d-d22a-4fa8-8430-855db04cb800|/93a3b8c3-481e-4fce-b934-c547866c05dc|/93a3b8c3-481e-4fce-b934-c547866c05dc|/93a3b8c3-481e-4fce-b934-c547866c05dc",
+        ""
+      ],
+      [
+        "pin_to_pin|3403600|444500|e372f83b-88e0-4ecd-a874-0b432d84ca73|94001df8-efcf-4ea8-97f7-4ee6bdc8bc12|/93a3b8c3-481e-4fce-b934-c547866c05dc|/93a3b8c3-481e-4fce-b934-c547866c05dc|/93a3b8c3-481e-4fce-b934-c547866c05dc",
+        ""
+      ],
+      [
+        "power_pin_not_driven|215900|1117600|bfaac04e-8c8c-4993-946c-15c37d976154|00000000-0000-0000-0000-000000000000|/93a3b8c3-481e-4fce-b934-c547866c05dc|/93a3b8c3-481e-4fce-b934-c547866c05dc|",
+        ""
+      ],
+      [
+        "power_pin_not_driven|215900|749300|1de28da5-4ad6-416c-abf2-5661c2899b8d|00000000-0000-0000-0000-000000000000|/93a3b8c3-481e-4fce-b934-c547866c05dc|/93a3b8c3-481e-4fce-b934-c547866c05dc|",
+        ""
+      ],
+      [
+        "power_pin_not_driven|254000|1524000|5423e8bd-f2f9-46d6-a0c1-152813796bb0|00000000-0000-0000-0000-000000000000|/93a3b8c3-481e-4fce-b934-c547866c05dc|/93a3b8c3-481e-4fce-b934-c547866c05dc|",
+        ""
+      ],
+      [
+        "power_pin_not_driven|279400|2070100|ceb25d77-b593-4160-b822-9728469849c7|00000000-0000-0000-0000-000000000000|/93a3b8c3-481e-4fce-b934-c547866c05dc|/93a3b8c3-481e-4fce-b934-c547866c05dc|",
+        ""
+      ],
+      [
+        "power_pin_not_driven|292100|2133600|ceb25d77-b593-4160-b822-9728469849c7|00000000-0000-0000-0000-000000000000|/93a3b8c3-481e-4fce-b934-c547866c05dc|/93a3b8c3-481e-4fce-b934-c547866c05dc|",
+        ""
+      ],
+      [
+        "power_pin_not_driven|368300|749300|5ec39a1b-cc19-4505-b1b9-6ed65b54b4d6|00000000-0000-0000-0000-000000000000|/93a3b8c3-481e-4fce-b934-c547866c05dc|/93a3b8c3-481e-4fce-b934-c547866c05dc|",
+        ""
+      ],
+      [
+        "power_pin_not_driven|558800|1104900|677a0f67-3d3b-4dad-bc08-2bd6c6bf67a0|00000000-0000-0000-0000-000000000000|/93a3b8c3-481e-4fce-b934-c547866c05dc|/93a3b8c3-481e-4fce-b934-c547866c05dc|",
+        ""
+      ]
+    ],
     "meta": {
       "version": 0
     },
@@ -640,12 +765,384 @@
           "label": "Datasheet",
           "name": "Datasheet",
           "show": true
+        },
+        {
+          "group_by": false,
+          "label": "BODY_DIAMETER",
+          "name": "BODY_DIAMETER",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "B_MAX",
+          "name": "B_MAX",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "B_MIN",
+          "name": "B_MIN",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "B_NOM",
+          "name": "B_NOM",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Check_prices",
+          "name": "Check_prices",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "D1_MAX",
+          "name": "D1_MAX",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "D1_MIN",
+          "name": "D1_MIN",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "D1_NOM",
+          "name": "D1_NOM",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "D2_NOM",
+          "name": "D2_NOM",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "DATASHEET_URL",
+          "name": "DATASHEET_URL",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "DMAX",
+          "name": "DMAX",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "DMIN",
+          "name": "DMIN",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "DNOM",
+          "name": "DNOM",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "D_MAX",
+          "name": "D_MAX",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "D_MIN",
+          "name": "D_MIN",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "D_NOM",
+          "name": "D_NOM",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "DigiKey_Part_Number",
+          "name": "DigiKey_Part_Number",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "E2_NOM",
+          "name": "E2_NOM",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "EMAX",
+          "name": "EMAX",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "EMIN",
+          "name": "EMIN",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "ENOM",
+          "name": "ENOM",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "E_MAX",
+          "name": "E_MAX",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "E_MIN",
+          "name": "E_MIN",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "E_NOM",
+          "name": "E_NOM",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Height",
+          "name": "Height",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "IPC",
+          "name": "IPC",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "JEDEC",
+          "name": "JEDEC",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "L1_MAX",
+          "name": "L1_MAX",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "L1_MIN",
+          "name": "L1_MIN",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "L1_NOM",
+          "name": "L1_NOM",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "L_MAX",
+          "name": "L_MAX",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "L_MIN",
+          "name": "L_MIN",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "L_NOM",
+          "name": "L_NOM",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MANUFACTURER",
+          "name": "MANUFACTURER",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MAXIMUM_PACKAGE_HEIGHT",
+          "name": "MAXIMUM_PACKAGE_HEIGHT",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MF",
+          "name": "MF",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MP",
+          "name": "MP",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MPN",
+          "name": "MPN",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer_Name",
+          "name": "Manufacturer_Name",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer_Part_Number",
+          "name": "Manufacturer_Part_Number",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Mouser Part Number",
+          "name": "Mouser Part Number",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Mouser Price/Stock",
+          "name": "Mouser Price/Stock",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "PACKAGE_TYPE",
+          "name": "PACKAGE_TYPE",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "PARTREV",
+          "name": "PARTREV",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "PINS",
+          "name": "PINS",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "PIN_COLUMNS",
+          "name": "PIN_COLUMNS",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "PIN_COUNT",
+          "name": "PIN_COUNT",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Package",
+          "name": "Package",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "SNAPEDA_PACKAGE_ID",
+          "name": "SNAPEDA_PACKAGE_ID",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "SNAPEDA_PN",
+          "name": "SNAPEDA_PN",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "SOURCE_URL",
+          "name": "SOURCE_URL",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "STANDARD",
+          "name": "STANDARD",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Pins",
+          "name": "Sim.Pins",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "SnapEDA_Link",
+          "name": "SnapEDA_Link",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "THERMAL_PAD",
+          "name": "THERMAL_PAD",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "UNIT",
+          "name": "UNIT",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "VACANCIES",
+          "name": "VACANCIES",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "BALL_ROWS",
+          "name": "BALL_ROWS",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Description",
+          "name": "Description",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "BALL_COLUMNS",
+          "name": "BALL_COLUMNS",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "#",
+          "name": "${ITEM_NUMBER}",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "A_MAX",
+          "name": "A_MAX",
+          "show": false
         }
       ],
       "filter_string": "",
       "group_symbols": true,
       "include_excluded_from_bom": true,
-      "name": "Default Editing",
+      "name": "",
       "sort_asc": true,
       "sort_field": "Reference"
     },
@@ -690,7 +1187,7 @@
         "uuid": "93a3b8c3-481e-4fce-b934-c547866c05dc"
       }
     ],
-    "used_designators": "#PWR1-66,BT1-3,C1-27,CN1-3,D1-5,H1-6,IC1-2,J1,LED1-7,Q1-3,R1-30,S1,SC1,SW1-8,U1-5",
+    "used_designators": "#PWR1-68,BT1-3,C1-27,CN1-3,D1-5,H1-6,IC1-2,J1,LED1-7,Q1-3,R1-30,S1,SC1,SW1-8,U1-5",
     "variants": []
   },
   "sheets": [
