@@ -1,6 +1,6 @@
 # Bill of Materials for HBFS-STARTSTOP-REMOTE-THIN
 
-This variant uses a slim (2.2mm) LiPo battery compatible with the iPod Nano 7th Generation. 
+This variant uses a slim LiPo battery compatible with the iPod Nano 7th Generation. 
 **R9** is modified to 1k to limit the charging current to 300mA. The battery uses a NTC 
 thermistor which connects to the charging circuit.
 

@@ -33,8 +33,8 @@ cost of this remote sits way past its original partlist of 11USD with free
 PCBs.
 
 Alternative power sources include Supercapacitors, AAA Batteries, and LiPo 
-battery cells with JST PH connectors. These are available from the 
-following suppliers:
+battery cells with directly soldered wires or JST PH connectors. These are 
+available from the following suppliers:
 - Supercapacitor [**ADCM-S05R5SA106RB**](https://octopart.com/part/abracon/ADCM-S05R5SA106RB)
 - Adafruit LiPo P/Ns [**1578**](https://www.adafruit.com/product/1578), [**4236**](https://www.adafruit.com/product/4236), [**258**](https://www.adafruit.com/product/258)
 - SparkFun LiPo P/Ns [**PRT-13854**](https://www.sparkfun.com/lithium-ion-battery-850mah.html), [**PRT-13851**](https://www.sparkfun.com/lithium-ion-battery-400mah.html)
@@ -82,13 +82,15 @@ cells available from SparkFun or Adafruit.
 This variant includes pads to solder battery cell wires such as ones from 
 the Akyga battery. Use this option at your own risk. The battery cell is 
 recommended to be protected by a BMS circuit. If you have no idea what 
-that is, this is a strong indicator to **pick any of the other variants**.
+that is, this may be a strong indicator to **pick any of the other 
+variants**.
 
 ### HBFS-STARTSTOP-REMOTE-AAA
 
 This is the variant where three smaller AAA batteries are used. This option 
 delivers enough voltage for the everything to function properly even when 
-batteries are at 1V each.
+batteries are at 1V each. This is the option that is most in line with the 
+original remote. No Type-C charging unfortunately for this option.
 
 ## Li-Ion and Li-Polymer Charging
 
