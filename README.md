@@ -62,7 +62,7 @@ costs, not logistics nor assembly costs.
 | HBFS-STARTSTOP-REMOTE-SUPERCAP | 5.5V Supercapacitor         | 15MM      | USB-C    | 47.99 USD           |
 | HBFS-STARTSTOP-REMOTE-JST      | JST PH LiPo Cell            | 8MM       | USB-C    | 46.92 USD           |
 | HBFS-STARTSTOP-REMOTE-LIPO     | Wired LiPo Cell             | 7MM       | USB-C    | 42.40 USD           |
-| HBFS-STARTSTOP-REMOTE-AAA      | AAA Batteries or NiMH Cells | 14MM      | Cell     | TBD                 |
+| HBFS-STARTSTOP-REMOTE-AAA      | AAA Batteries or NiMH Cells | 14MM      | Cell     | 34.33 USD           |
 
 ### HBFS-STARTSTOP-REMOTE-THIN
 

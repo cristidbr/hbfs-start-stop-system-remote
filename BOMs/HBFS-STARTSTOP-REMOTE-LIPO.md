@@ -1,4 +1,4 @@
-# Bill of Materials for HBFS-STARTSTOP-REMOTE-JST
+# Bill of Materials for HBFS-STARTSTOP-REMOTE-LIPO
 
 This variant uses directly soldered battery wires to the bottom of the board.
 Pads are marked **BT2** and charging current is set to 500mA.
