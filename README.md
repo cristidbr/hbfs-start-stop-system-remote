@@ -2,7 +2,7 @@
 
 This is a premium remake of the original 
 [p1rse](https://github.com/p1rse/robot-sumo-start-module) remote which 
-is yet to be designed in KiCAD. 
+is re-designed in KiCAD. 
 
 This project improves upon the original in some few key areas:
 
@@ -59,15 +59,15 @@ remote, all 3D models are made available in the repo. For a manufacturing
 batch of 10 units, the listed price only includes the material costs, not 
 logistics nor assembly costs.
 
-| Part Number      | Power Source                | Thickness | Charging | Unit Cost (10-pack) |
-|------------------|-----------------------------|-----------|----------|---------------------|
-| -REMOTE-THIN     | iPod Battery 616-0639/0640  | 4MM       | USB-C    | 47.64 USD           |
-| -REMOTE-SUPERCAP | 5.5V Supercapacitor         | 15MM      | USB-C    | 47.99 USD           |
-| -REMOTE-JST      | JST PH LiPo Cell            | 8MM       | USB-C    | 46.92 USD           |
-| -REMOTE-LIPO     | Wired LiPo Cell             | 7MM       | USB-C    | 42.40 USD           |
-| -REMOTE-AAA      | AAA Batteries or NiMH Cells | 14MM      | Cell     | 34.33 USD           |
+| Variant   | Power Source                | Thickness | Charging | Unit Cost (10-pack) |
+|-----------|-----------------------------|-----------|----------|---------------------|
+| -THIN     | iPod Battery 616-0639/0640  | 4MM       | USB-C    | 47.64 USD           |
+| -SUPERCAP | 5.5V Supercapacitor         | 15MM      | USB-C    | 47.99 USD           |
+| -JST      | JST PH LiPo Cell            | 8MM       | USB-C    | 46.92 USD           |
+| -LIPO     | Wired LiPo Cell             | 7MM       | USB-C    | 42.40 USD           |
+| -AAA      | AAA Batteries or NiMH Cells | 14MM      | Cell     | 34.33 USD           |
 
-All part numbers start with **HBFS-STARTSTOP**. As such, the full P/N for
+All part numbers start with **HBFS-STARTSTOP-REMOTE**. As such, the full P/N for
 the Super Capacitor version would be **HBFS-STARTSTOP-REMOTE-SUPERCAP**.
 
 ### HBFS-STARTSTOP-REMOTE-THIN
@@ -98,7 +98,8 @@ of the other constructive variants**.
 This is the variant where three smaller AAA batteries are used. This option 
 delivers enough voltage for the everything to function properly even when 
 batteries discharged to 1V each. This is the option that is most in tune 
-with the original remote. No Type-C or direct re-charging unfortunately.
+with the original remote. The mid battery may get out if bumped. No USB 
+Type-C or direct re-charging unfortunately.
 
 ## Li-Ion and Li-Polymer Charging
 
