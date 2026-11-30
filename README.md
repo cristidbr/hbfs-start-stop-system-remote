@@ -51,23 +51,72 @@ resistance limitation.
 
 The following part numbers have been designated to each of the constructive 
 variants. Contributions are welcome, and if someone finds a better way to 
-power this remote, all 3D models are made available in the repo.
+power this remote, all 3D models are made available in the repo. For a 
+manufacturing batch of 10 units, the listed price only includes the materials 
+required and not logistics nor assembly costs.
 
-| P/N                            | Power Source               | Thickness | Charging | Unit Cost (10-pack) |
-|--------------------------------|----------------------------|-----------|----------|---------------------|
-| HBFS-STARTSTOP-REMOTE-THIN     | iPod Battery 616-0639/0640 | 4MM       | USB-C    | TBD                 |
-| HBFS-STARTSTOP-REMOTE-SUPERCAP | 5.5V Supercapacitor        | 15MM      | USB-C    | TBD                 |
-| HBFS-STARTSTOP-REMOTE-JST      | JST PH LiPo Cell           | 8MM-15MM  | USB-C    | TBD                 |
-| HBFS-STARTSTOP-REMOTE-LIPO     | Wired LiPo Cell            | 6MM       | USB-C    | TBD                 |
-| HBFS-STARTSTOP-REMOTE-AAA      | AAA Batteries or NiMH      | 14MM      | Cell     | TBD                 |
+| P/N                            | Power Source                | Thickness | Charging | Unit Cost (10-pack) |
+|--------------------------------|-----------------------------|-----------|----------|---------------------|
+| HBFS-STARTSTOP-REMOTE-THIN     | iPod Battery 616-0639/0640  | 4MM       | USB-C    | 47.63 USD           |
+| HBFS-STARTSTOP-REMOTE-SUPERCAP | 5.5V Supercapacitor         | 15MM      | USB-C    | TBD                 |
+| HBFS-STARTSTOP-REMOTE-JST      | JST PH LiPo Cell            | 8MM-15MM  | USB-C    | TBD                 |
+| HBFS-STARTSTOP-REMOTE-LIPO     | Wired LiPo Cell             | 6MM       | USB-C    | TBD                 |
+| HBFS-STARTSTOP-REMOTE-AAA      | AAA Batteries or NiMH Cells | 14MM      | Cell     | TBD                 |
 
+### HBFS-STARTSTOP-REMOTE-THIN
 
-## Charging
+This is the flagship model at only 4mm thick.
+
+### HBFS-STARTSTOP-REMOTE-SUPERCAP
+
+This is the variant where we live in the future and uses a SuperCapacitor. 
+Easy to re-charge carry, and fly with.
+
+### HBFS-STARTSTOP-REMOTE-JST
+
+This variant includes the JST PH battery connector commmon on many Li-Po 
+cells available from SparkFun or Adafruit.
+
+### HBFS-STARTSTOP-REMOTE-LIPO
+
+This variant includes pads to solder battery cell wires such as ones from 
+the Akyga battery. Use this option at your own risk. The battery cell is 
+recommended to be protected by a BMS circuit. If you have no idea what 
+that is, this is a strong indicator to **pick any of the other variants**.
+
+### HBFS-STARTSTOP-REMOTE-AAA
+
+This is the variant where three smaller AAA batteries are used. This option 
+delivers enough voltage for the everything to function properly even when 
+batteries are at 1V each.
+
+## Li-Ion and Li-Polymer Charging
 
 The charging chip used is the TI's **BQ25170DSGR** featuring low quiescent 
 current and up to 800mA of charging current. The current settings have to 
-be sized for the appropriate cell used. 
+be sized for the appropriate cell used. Adjust R9 appropriately.
 
+## Keycaps and RGB LEDs
+
+**Kailh PG1316S** keycaps are compatible with the Cherry MX ULP switches, 
+as found out by [PR#13](https://github.com/pashutk/Cherry_MX_ULP/issues/13) 
+in the Cherry MX ULP repository. Thanks to the custom keyboard community 
+there are several ways to [source keycaps](https://github.com/pashutk/Cherry_MX_ULP#keycaps). 
+The recommended clear keycaps will allow users to observe the mechanical 
+intricacy of the switch itself.
+
+The **MX6C-K3NB** low profile keyboard switch is commonly used with the 
+SK6805-E-J LEDs. Since these are not directly available through regular 
+distributors and have various part numbers (such as SK6805-EC15 from 
+Normandled), an ams OSRAM RGB un-addressable RGB LED can be used as the
+more expensive alternative.
+
+## Programming LED
+
+The programming LED recommended is a thin 0.8mm plastic encased emitter 
+from Inolux. This option should be impact resistant if the remote is to 
+be carried in a toolbox. If not available to easily source, the more 
+common Vishay P/N VSMY2943SL with a narrower FoV can be used instead.
 
 ## Contributions
 
