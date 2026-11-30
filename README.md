@@ -51,7 +51,9 @@ limitation.
 ## Constructive Variants and Part Numbers
 
 The following part numbers have been designated to each of the constructive 
-variants. The PCB board and schematic are the same for all variants. 
+variants. The PCB board and schematic are the same for all variants, but
+the BOMs differ depending on the model.
+
 Contributions are welcome, and if someone finds a better way to power this 
 remote, all 3D models are made available in the repo. For a manufacturing 
 batch of 10 units, the listed price only includes the material costs, not 
