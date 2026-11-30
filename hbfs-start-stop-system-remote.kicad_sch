@@ -24000,7 +24000,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "600"
+		(property "Value" "620"
 			(at 106.68 45.7199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24796,7 +24796,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 192.532 78.74 90)
 			(hide yes)
 			(show_name no)

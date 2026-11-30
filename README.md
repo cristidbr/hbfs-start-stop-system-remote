@@ -53,13 +53,13 @@ The following part numbers have been designated to each of the constructive
 variants. Contributions are welcome, and if someone finds a better way to 
 power this remote, all 3D models are made available in the repo.
 
-| P/N                            | Power Source          | Thickness | Charging | Unit Cost (10-pack) |
-|--------------------------------|-----------------------|-----------|----------|---------------------|
-| HBFS-STARTSTOP-REMOTE-THIN     | iPod Battery 616-0640 | 4MM       | USB-C    | TBD                 |
-| HBFS-STARTSTOP-REMOTE-SUPERCAP | 5.5V Supercapacitor   | 15MM      | USB-C    | TBD                 |
-| HBFS-STARTSTOP-REMOTE-JST      | JST PH LiPo Cell      | 8MM-15MM  | USB-C    | TBD                 |
-| HBFS-STARTSTOP-REMOTE-LIPO     | Wired LiPo Cell       | 6MM       | USB-C    | TBD                 |
-| HBFS-STARTSTOP-REMOTE-AAA      | AAA Batteries or NiMH | 14MM      | Cell     | TBD                 |
+| P/N                            | Power Source               | Thickness | Charging | Unit Cost (10-pack) |
+|--------------------------------|----------------------------|-----------|----------|---------------------|
+| HBFS-STARTSTOP-REMOTE-THIN     | iPod Battery 616-0639/0640 | 4MM       | USB-C    | TBD                 |
+| HBFS-STARTSTOP-REMOTE-SUPERCAP | 5.5V Supercapacitor        | 15MM      | USB-C    | TBD                 |
+| HBFS-STARTSTOP-REMOTE-JST      | JST PH LiPo Cell           | 8MM-15MM  | USB-C    | TBD                 |
+| HBFS-STARTSTOP-REMOTE-LIPO     | Wired LiPo Cell            | 6MM       | USB-C    | TBD                 |
+| HBFS-STARTSTOP-REMOTE-AAA      | AAA Batteries or NiMH      | 14MM      | Cell     | TBD                 |
 
 
 ## Charging
