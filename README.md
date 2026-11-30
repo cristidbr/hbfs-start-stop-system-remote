@@ -58,8 +58,8 @@ costs, not logistics nor assembly costs.
 
 | P/N                            | Power Source                | Thickness | Charging | Unit Cost (10-pack) |
 |--------------------------------|-----------------------------|-----------|----------|---------------------|
-| HBFS-STARTSTOP-REMOTE-THIN     | iPod Battery 616-0639/0640  | 4MM       | USB-C    | 47.63 USD           |
-| HBFS-STARTSTOP-REMOTE-SUPERCAP | 5.5V Supercapacitor         | 15MM      | USB-C    | TBD                 |
+| HBFS-STARTSTOP-REMOTE-THIN     | iPod Battery 616-0639/0640  | 4MM       | USB-C    | 47.64 USD           |
+| HBFS-STARTSTOP-REMOTE-SUPERCAP | 5.5V Supercapacitor         | 15MM      | USB-C    | 47.99 USD           |
 | HBFS-STARTSTOP-REMOTE-JST      | JST PH LiPo Cell            | 8MM-15MM  | USB-C    | TBD                 |
 | HBFS-STARTSTOP-REMOTE-LIPO     | Wired LiPo Cell             | 6MM       | USB-C    | TBD                 |
 | HBFS-STARTSTOP-REMOTE-AAA      | AAA Batteries or NiMH Cells | 14MM      | Cell     | TBD                 |
