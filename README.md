@@ -8,18 +8,19 @@ This project improves upon the original in some few key areas:
 
 - High quality Cherry MX ULP switches with RGB LEDs
 - Removes pointing of the remote towards the robot
-- High power OSRAM infrared LEDs
+- High power OSRAM automotive infrared LED emitters
 - STM32 microcontroller
 - Power options ranging from Supercapacitors, Lithium cells and AAA batteries
 - Charging via USB-C
-- Zero switches, touch to power on, auto power off
+- Zero Power Switch, touch to power on, auto power off
 - Lighweight and sleek design
 - Lanyard compatible
+- OSHW Certified
 
 In the style of the original remote, the BOM uses a carefully curated 
 list of components that were singlehandedly selected for supply chain 
-availability across the world, with one exception. Keycaps. Those remain 
-challenging to source.
+availability across the world while keeping the build quality to the 
+most premium level achievable.
 
 ## Power Sourcing
 
@@ -70,7 +71,7 @@ This is the flagship model at only 4mm thick.
 ### HBFS-STARTSTOP-REMOTE-SUPERCAP
 
 This is the variant where we live in the future and uses a SuperCapacitor. 
-Easy to re-charge carry, and fly with.
+Quick to re-charge, carry, and fly with.
 
 ### HBFS-STARTSTOP-REMOTE-JST
 
