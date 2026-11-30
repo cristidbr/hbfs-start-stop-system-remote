@@ -15,14 +15,14 @@ This project improves upon the original in some few key areas:
 - Zero Power Switch, touch to power on, auto power off
 - Lighweight and sleek design
 - Lanyard compatible
-- OSHW Certified
+- OSHW Certified [TODO]
 
 In the style of the original remote, the BOM uses a carefully curated 
 list of components that were singlehandedly selected for supply chain 
-availability across the world while keeping the build quality to the 
-most premium level achievable.
+availability across the world while keeping the highest build 
+and components quality level achievable.
 
-## Power Sourcing
+## Power Source
 
 As shipping batteries is difficult due to airline regulations, this remote 
 uses an iPod nano 7th generation replacement battery P/Ns **616-0639** 
@@ -44,17 +44,17 @@ available from the following suppliers:
 
 The original design used two AA batteries. Since two standard AA batteries 
 only sum up to 3V when brand new, there were not enough volts to push the 
-infrared emitters very high. There were not enough amps as well, and the 
-design used an electrolytic cap to overcome the high internal battery 
-resistance limitation.
+infrared emitters very high. The original design used an electrolytic cap 
+to overcome the high internal peak current and high battery resistance 
+limitation.
 
 ## Part Numbers
 
 The following part numbers have been designated to each of the constructive 
 variants. Contributions are welcome, and if someone finds a better way to 
 power this remote, all 3D models are made available in the repo. For a 
-manufacturing batch of 10 units, the listed price only includes the materials 
-required and not logistics nor assembly costs.
+manufacturing batch of 10 units, the listed price only includes the material 
+costs, not logistics nor assembly costs.
 
 | P/N                            | Power Source                | Thickness | Charging | Unit Cost (10-pack) |
 |--------------------------------|-----------------------------|-----------|----------|---------------------|
@@ -71,7 +71,7 @@ This is the flagship model at only 4mm thick.
 ### HBFS-STARTSTOP-REMOTE-SUPERCAP
 
 This is the variant where we live in the future and uses a SuperCapacitor. 
-Quick to re-charge, carry, and fly with.
+Quick to re-charge, carry, and fly with. On the thicker side.
 
 ### HBFS-STARTSTOP-REMOTE-JST
 
@@ -80,18 +80,19 @@ cells available from SparkFun or Adafruit.
 
 ### HBFS-STARTSTOP-REMOTE-LIPO
 
-This variant includes pads to solder battery cell wires such as ones from 
-the Akyga battery. Use this option at your own risk. The battery cell is 
-recommended to be protected by a BMS circuit. If you have no idea what 
-that is, this may be a strong indicator to **pick any of the other 
-variants**.
+This variant includes pads to directly solder battery cell wires such as 
+ones from the Akyga battery. There are precautions to take when handling 
+loose battery wires. Use this option at your own risk. The battery cell 
+is recommended to be protected by its own separate BMS circuit. If you 
+have no idea what that is, this may be a strong indicator to **pick any 
+of the other constructive variants**.
 
 ### HBFS-STARTSTOP-REMOTE-AAA
 
 This is the variant where three smaller AAA batteries are used. This option 
 delivers enough voltage for the everything to function properly even when 
-batteries are at 1V each. This is the option that is most in line with the 
-original remote. No Type-C charging unfortunately for this option.
+batteries discharged to 1V each. This is the option that is most in tune 
+with the original remote. No Type-C or direct re-charging unfortunately.
 
 ## Li-Ion and Li-Polymer Charging
 
