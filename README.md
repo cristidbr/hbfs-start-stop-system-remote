@@ -52,7 +52,7 @@ limitation.
 
 The following part numbers have been designated to each of the constructive 
 variants. The PCB board and schematic are the same for all variants, but
-the BOMs differ depending on the model.
+the BOMs differ.
 
 Contributions are welcome, and if someone finds a better way to power this 
 remote, all 3D models are made available in the repo. For a manufacturing 
@@ -67,8 +67,7 @@ logistics nor assembly costs.
 | -LIPO     | Wired LiPo Cell             | 7MM       | USB-C    | 42.40 USD           |
 | -AAA      | AAA Batteries or NiMH Cells | 14MM      | Cell     | 34.33 USD           |
 
-All part numbers start with **HBFS-STARTSTOP-REMOTE**. As such, the full P/N for
-the Super Capacitor version would be **HBFS-STARTSTOP-REMOTE-SUPERCAP**.
+All part numbers start with **HBFS-STARTSTOP-REMOTE**.
 
 ### HBFS-STARTSTOP-REMOTE-THIN
 
@@ -76,7 +75,7 @@ This is the flagship model at only 4mm thick.
 
 ### HBFS-STARTSTOP-REMOTE-SUPERCAP
 
-This is the variant where we live in the future and uses a SuperCapacitor. 
+This is the variant where we live in the future and use SuperCapacitors. 
 Quick to re-charge, carry, and fly with. On the thicker side.
 
 ### HBFS-STARTSTOP-REMOTE-JST
@@ -97,15 +96,15 @@ of the other constructive variants**.
 
 This is the variant where three smaller AAA batteries are used. This option 
 delivers enough voltage for the everything to function properly even when 
-batteries discharged to 1V each. This is the option that is most in tune 
-with the original remote. The mid battery may get out if bumped. No USB 
+batteries get discharged to 1V each. This is the option that is most in tune 
+with the original remote. The mid battery may get out when bumped. No USB 
 Type-C or direct re-charging unfortunately.
 
 ## Li-Ion and Li-Polymer Charging
 
 The charging chip used is the TI's **BQ25170DSGR** featuring low quiescent 
-current and up to 800mA of charging current. The current settings have to 
-be sized for the appropriate cell used. Adjust R9 appropriately.
+current and up to 800mA of charging current. Adjust R9 appropriately to 
+adjust the current settings for the cell used. 
 
 ## Keycaps and RGB LEDs
 
