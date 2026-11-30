@@ -19,8 +19,8 @@ This project improves upon the original in some few key areas:
 
 In the style of the original remote, the BOM uses a carefully curated 
 list of components that were singlehandedly selected for supply chain 
-availability across the world while keeping the highest build 
-and components quality level achievable.
+availability across the world while maintaining the highest possible 
+build quality.
 
 ## Power Source
 
@@ -48,21 +48,25 @@ infrared emitters very high. The original design used an electrolytic cap
 to overcome the high internal peak current and high battery resistance 
 limitation.
 
-## Part Numbers
+## Constructive Variants and Part Numbers
 
 The following part numbers have been designated to each of the constructive 
-variants. Contributions are welcome, and if someone finds a better way to 
-power this remote, all 3D models are made available in the repo. For a 
-manufacturing batch of 10 units, the listed price only includes the material 
-costs, not logistics nor assembly costs.
+variants. The PCB board and schematic are the same for all variants. 
+Contributions are welcome, and if someone finds a better way to power this 
+remote, all 3D models are made available in the repo. For a manufacturing 
+batch of 10 units, the listed price only includes the material costs, not 
+logistics nor assembly costs.
 
-| P/N                            | Power Source                | Thickness | Charging | Unit Cost (10-pack) |
-|--------------------------------|-----------------------------|-----------|----------|---------------------|
-| HBFS-STARTSTOP-REMOTE-THIN     | iPod Battery 616-0639/0640  | 4MM       | USB-C    | 47.64 USD           |
-| HBFS-STARTSTOP-REMOTE-SUPERCAP | 5.5V Supercapacitor         | 15MM      | USB-C    | 47.99 USD           |
-| HBFS-STARTSTOP-REMOTE-JST      | JST PH LiPo Cell            | 8MM       | USB-C    | 46.92 USD           |
-| HBFS-STARTSTOP-REMOTE-LIPO     | Wired LiPo Cell             | 7MM       | USB-C    | 42.40 USD           |
-| HBFS-STARTSTOP-REMOTE-AAA      | AAA Batteries or NiMH Cells | 14MM      | Cell     | 34.33 USD           |
+| Part Number      | Power Source                | Thickness | Charging | Unit Cost (10-pack) |
+|------------------|-----------------------------|-----------|----------|---------------------|
+| -REMOTE-THIN     | iPod Battery 616-0639/0640  | 4MM       | USB-C    | 47.64 USD           |
+| -REMOTE-SUPERCAP | 5.5V Supercapacitor         | 15MM      | USB-C    | 47.99 USD           |
+| -REMOTE-JST      | JST PH LiPo Cell            | 8MM       | USB-C    | 46.92 USD           |
+| -REMOTE-LIPO     | Wired LiPo Cell             | 7MM       | USB-C    | 42.40 USD           |
+| -REMOTE-AAA      | AAA Batteries or NiMH Cells | 14MM      | Cell     | 34.33 USD           |
+
+All part numbers start with **HBFS-STARTSTOP**. As such, the full P/N for
+the Super Capacitor version would be **HBFS-STARTSTOP-REMOTE-SUPERCAP**.
 
 ### HBFS-STARTSTOP-REMOTE-THIN
 
