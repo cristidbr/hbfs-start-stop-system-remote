@@ -4,6 +4,8 @@ This is a premium remake of the original
 [p1rse](https://github.com/p1rse/robot-sumo-start-module) remote which 
 is re-designed in KiCAD. 
 
+![HBFS Robotics StartStop System Remote](./resources/hbfs-startstop-remote-repo-banner.png)
+
 This project improves upon the original in some few key areas:
 
 - High quality Cherry MX ULP switches with RGB LEDs
