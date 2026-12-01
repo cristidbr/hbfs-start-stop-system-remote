@@ -14993,7 +14993,7 @@
 			)
 		)
 	)
-	(global_label "ADDR3"
+	(global_label "ADDR4"
 		(shape input)
 		(at 303.53 229.87 180)
 		(fields_autoplaced yes)
@@ -15257,7 +15257,7 @@
 			)
 		)
 	)
-	(global_label "ADDR2"
+	(global_label "ADDR0"
 		(shape input)
 		(at 332.74 234.95 0)
 		(fields_autoplaced yes)
@@ -15473,7 +15473,7 @@
 			)
 		)
 	)
-	(global_label "ADDR0"
+	(global_label "ADDR2"
 		(shape input)
 		(at 332.74 240.03 0)
 		(fields_autoplaced yes)
@@ -15713,7 +15713,7 @@
 			)
 		)
 	)
-	(global_label "ADDR4"
+	(global_label "ADDR3"
 		(shape input)
 		(at 303.53 232.41 180)
 		(fields_autoplaced yes)
