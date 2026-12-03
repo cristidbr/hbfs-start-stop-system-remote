@@ -14393,7 +14393,7 @@
 			)
 		)
 	)
-	(global_label "STOP_R"
+	(global_label "START_R"
 		(shape input)
 		(at 328.93 166.37 0)
 		(fields_autoplaced yes)
@@ -14405,7 +14405,7 @@
 		)
 		(uuid "1565d4fd-1e51-427f-a7f0-0605a798ca00")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 338.9304 166.37 0)
+			(at 339.6561 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14417,7 +14417,7 @@
 			)
 		)
 	)
-	(global_label "START"
+	(global_label "STOP"
 		(shape input)
 		(at 285.75 196.85 180)
 		(fields_autoplaced yes)
@@ -14429,7 +14429,7 @@
 		)
 		(uuid "17187dc5-5ff8-4200-a296-e80fc0ff7ff6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 277.2615 196.85 0)
+			(at 277.9872 196.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14633,7 +14633,7 @@
 			)
 		)
 	)
-	(global_label "STOP_B"
+	(global_label "START_G"
 		(shape input)
 		(at 328.93 161.29 0)
 		(fields_autoplaced yes)
@@ -14645,7 +14645,7 @@
 		)
 		(uuid "31a99a68-f0d2-4dde-ae92-715d459b3c7b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 338.9304 161.29 0)
+			(at 339.6561 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15185,7 +15185,7 @@
 			)
 		)
 	)
-	(global_label "STOP"
+	(global_label "START"
 		(shape input)
 		(at 285.75 199.39 180)
 		(fields_autoplaced yes)
@@ -15197,7 +15197,7 @@
 		)
 		(uuid "9bff8bb3-23e1-4e6d-8373-dfd211452fa4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 277.9872 199.39 0)
+			(at 277.2615 199.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15353,7 +15353,7 @@
 			)
 		)
 	)
-	(global_label "START_G"
+	(global_label "STOP_B"
 		(shape input)
 		(at 328.93 171.45 0)
 		(fields_autoplaced yes)
@@ -15365,7 +15365,7 @@
 		)
 		(uuid "b196fbf3-7474-4362-bc9a-e868432967ee")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 339.6561 171.45 0)
+			(at 338.9304 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15449,7 +15449,7 @@
 			)
 		)
 	)
-	(global_label "START_R"
+	(global_label "STOP_R"
 		(shape input)
 		(at 328.93 173.99 0)
 		(fields_autoplaced yes)
@@ -15461,7 +15461,7 @@
 		)
 		(uuid "bc325ef9-a646-430e-8eed-14f8f77ed1f0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 339.6561 173.99 0)
+			(at 338.9304 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15497,7 +15497,7 @@
 			)
 		)
 	)
-	(global_label "STOP_G"
+	(global_label "START_B"
 		(shape input)
 		(at 328.93 163.83 0)
 		(fields_autoplaced yes)
@@ -15509,7 +15509,7 @@
 		)
 		(uuid "c667ae7d-79d9-492e-914b-f12fa3bc3955")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 338.9304 163.83 0)
+			(at 339.6561 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15593,7 +15593,7 @@
 			)
 		)
 	)
-	(global_label "RGB_LEDS_V"
+	(global_label "IR_V"
 		(shape input)
 		(at 209.55 157.48 180)
 		(fields_autoplaced yes)
@@ -15605,7 +15605,7 @@
 		)
 		(uuid "d49967d6-9926-4c01-8462-51ec0b887293")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 195.0744 157.48 0)
+			(at 202.6338 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15833,7 +15833,7 @@
 			)
 		)
 	)
-	(global_label "START_B"
+	(global_label "STOP_G"
 		(shape input)
 		(at 328.93 168.91 0)
 		(fields_autoplaced yes)
@@ -15845,7 +15845,7 @@
 		)
 		(uuid "f849a158-b063-4d82-93d4-c0de0974285b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 339.6561 168.91 0)
+			(at 338.9304 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
