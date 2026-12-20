@@ -1,6 +1,6 @@
 # HBFS Robotics Start Stop System Remote
 
-This is a premium remake of the original 
+This is a remake of the original 
 [p1rse](https://github.com/p1rse/robot-sumo-start-module) remote which 
 is re-designed in KiCAD. 
 
@@ -63,7 +63,7 @@ logistics nor assembly costs.
 
 | Variant   | Power Source                | Thickness | Charging | Unit Cost (10-pack) |
 |-----------|-----------------------------|-----------|----------|---------------------|
-| -THIN     | iPod Battery 616-0639/0640  | 4MM       | USB-C    | 47.64 USD           |
+| -THIN     | iPod Battery 616-0639/0640  | 4MM       | USB-C    | 49.23 USD           |
 | -SUPERCAP | 5.5V Supercapacitor         | 15MM      | USB-C    | 47.99 USD           |
 | -JST      | JST PH LiPo Cell            | 8MM       | USB-C    | 46.92 USD           |
 | -LIPO     | Wired LiPo Cell             | 7MM       | USB-C    | 42.40 USD           |
