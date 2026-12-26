@@ -79,7 +79,7 @@ int main(void)
 {
 
   /* USER CODE BEGIN 1 */
-
+  uint32_t blink_ms = 0x00;
   /* USER CODE END 1 */
 
   /* MCU Configuration--------------------------------------------------------*/
@@ -107,6 +107,7 @@ int main(void)
   MX_USB_PCD_Init();
   MX_TIM6_Init();
   /* USER CODE BEGIN 2 */
+  Board_Init();
 
   /* USER CODE END 2 */
 
@@ -114,6 +115,15 @@ int main(void)
   /* USER CODE BEGIN WHILE */
   while (1)
   {
+    // blink 
+    if( HAL_GetTick() > blink_ms ) 
+    {
+      blink_ms = HAL_GetTick() + 100;
+      LED_TOGGLE;
+    }
+
+    Board_Loop();
+
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */

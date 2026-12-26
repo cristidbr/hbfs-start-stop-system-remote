@@ -8,6 +8,7 @@
 
 #define LED_ON              HAL_GPIO_WritePin( BOARD_LED_PORT, BOARD_LED_PIN, GPIO_PIN_RESET )
 #define LED_OFF             HAL_GPIO_WritePin( BOARD_LED_PORT, BOARD_LED_PIN, GPIO_PIN_SET )
+#define LED_TOGGLE          HAL_GPIO_TogglePin( BOARD_LED_PORT, BOARD_LED_PIN )
 
 #define POWER_HOLD_PORT     GPIOA 
 #define POWER_HOLD_PIN      GPIO_PIN_5 
@@ -53,6 +54,12 @@
 #define STOP_RGB_G_OFF      HAL_GPIO_WritePin( STOP_RGB_G_PORT, STOP_RGB_G_PIN, GPIO_PIN_SET )
 #define STOP_RGB_B_OFF      HAL_GPIO_WritePin( STOP_RGB_B_PORT, STOP_RGB_B_PIN, GPIO_PIN_SET )
 
+#define BOARD_AUTO_POWEROFF_CONFIRM       250UL 
+#define BOARD_AUTO_POWEROFF_TIMEOUT       30000UL
+
+
+void Board_Init( void );
+void Board_Loop( void );
 
 
 #endif
