@@ -67,6 +67,6 @@ extern uint8_t stop_rgb_led_b;
 
 void Board_Init( void );
 void Board_Loop( void );
-
+void Board_PWMCycle( uint32_t count );
 
 #endif

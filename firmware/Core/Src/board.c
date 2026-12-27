@@ -31,8 +31,6 @@ void Board_Init( void )
     STOP_RGB_R_OFF;
     STOP_RGB_G_OFF;
     STOP_RGB_B_OFF;
-
-    
 }
 
 
@@ -60,3 +58,25 @@ void Board_Loop( void )
     }
 }
 
+void Board_PWMCycle( uint32_t count )
+{
+    uint8_t value = count % 16;
+
+    if( value >= start_rgb_led_r ) START_RGB_R_OFF;
+    else START_RGB_R_ON;
+
+    if( value >= start_rgb_led_g ) START_RGB_G_OFF;
+    else START_RGB_G_ON;
+
+    if( value >= start_rgb_led_b ) START_RGB_B_OFF;
+    else START_RGB_B_ON;
+
+    if( value >= stop_rgb_led_r ) STOP_RGB_R_OFF;
+    else STOP_RGB_R_ON;
+
+    if( value >= stop_rgb_led_g ) STOP_RGB_G_OFF;
+    else STOP_RGB_G_ON;
+
+    if( value >= stop_rgb_led_b ) STOP_RGB_B_OFF;
+    else STOP_RGB_B_ON;
+}
