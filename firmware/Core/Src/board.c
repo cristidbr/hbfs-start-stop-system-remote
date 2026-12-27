@@ -80,3 +80,12 @@ void Board_PWMCycle( uint32_t count )
     if( value >= stop_rgb_led_b ) STOP_RGB_B_OFF;
     else STOP_RGB_B_ON;
 }
+
+uint8_t Board_GetConfigAddress( void )
+{
+    return ( ADDRESS_B0_VALUE ? 0x01 : 0x00 ) |
+        ( ADDRESS_B1_VALUE << 0x01 ) | 
+        ( ADDRESS_B2_VALUE << 0x02 ) | 
+        ( ADDRESS_B3_VALUE << 0x03 ) | 
+        ( ADDRESS_B4_VALUE << 0x04 );
+}

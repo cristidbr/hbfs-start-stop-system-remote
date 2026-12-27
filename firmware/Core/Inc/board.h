@@ -54,6 +54,24 @@
 #define STOP_RGB_G_OFF      HAL_GPIO_WritePin( STOP_RGB_G_PORT, STOP_RGB_G_PIN, GPIO_PIN_SET )
 #define STOP_RGB_B_OFF      HAL_GPIO_WritePin( STOP_RGB_B_PORT, STOP_RGB_B_PIN, GPIO_PIN_SET )
 
+#define ADDRESS_B0_PORT      GPIOB 
+#define ADDRESS_B1_PORT      GPIOB 
+#define ADDRESS_B2_PORT      GPIOB 
+#define ADDRESS_B3_PORT      GPIOA
+#define ADDRESS_B4_PORT      GPIOA 
+
+#define ADDRESS_B0_PIN       GPIO_PIN_2
+#define ADDRESS_B1_PIN       GPIO_PIN_1 
+#define ADDRESS_B2_PIN       GPIO_PIN_0 
+#define ADDRESS_B3_PIN       GPIO_PIN_3
+#define ADDRESS_B4_PIN       GPIO_PIN_4 
+
+#define ADDRESS_B0_VALUE     (( ADDRESS_B0_PORT->IDR & ADDRESS_B0_PIN ) != 0x00 )
+#define ADDRESS_B1_VALUE     (( ADDRESS_B1_PORT->IDR & ADDRESS_B1_PIN ) != 0x00 )
+#define ADDRESS_B2_VALUE     (( ADDRESS_B2_PORT->IDR & ADDRESS_B2_PIN ) != 0x00 )
+#define ADDRESS_B3_VALUE     (( ADDRESS_B3_PORT->IDR & ADDRESS_B3_PIN ) != 0x00 )
+#define ADDRESS_B4_VALUE     (( ADDRESS_B4_PORT->IDR & ADDRESS_B4_PIN ) != 0x00 )
+
 #define BOARD_AUTO_POWEROFF_CONFIRM       250UL 
 #define BOARD_AUTO_POWEROFF_TIMEOUT       30000UL
 
@@ -68,5 +86,6 @@ extern uint8_t stop_rgb_led_b;
 void Board_Init( void );
 void Board_Loop( void );
 void Board_PWMCycle( uint32_t count );
+uint8_t Board_GetConfigAddress( void );
 
 #endif

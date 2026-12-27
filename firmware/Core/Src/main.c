@@ -21,6 +21,7 @@
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
+#include <stdio.h>
 #include "board.h"
 #include "sk6805.h"
 /* USER CODE END Includes */
@@ -112,6 +113,8 @@ int main(void)
   SK6805_Init();
 
   SK6805_Refresh( 0x00 );
+
+  printf( "Address: %d\r\n", Board_GetConfigAddress() );
 
   /* USER CODE END 2 */
 
@@ -511,6 +514,11 @@ static void MX_GPIO_Init(void)
 }
 
 /* USER CODE BEGIN 4 */
+int __io_putchar( int ch ) 
+{
+  HAL_UART_Transmit( &huart1, ( uint8_t* ) &ch, 1, 0xFFFF );
+  return ch;
+}
 
 /* USER CODE END 4 */
 
