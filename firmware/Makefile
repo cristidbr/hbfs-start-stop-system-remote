@@ -36,6 +36,7 @@ BUILD_DIR = build
 ######################################
 # C sources
 C_SOURCES =  \
+Core/Src/microdelay.c \
 Core/Src/sk6805.c \
 Core/Src/board.c \
 Core/Src/main.c \
