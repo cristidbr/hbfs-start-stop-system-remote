@@ -4,6 +4,14 @@
 uint8_t board_power_deactivated = 0x00;
 uint32_t board_power_sample_ms = 0x00;
 
+uint8_t start_rgb_led_r = 0x00;
+uint8_t start_rgb_led_g = 0x00;
+uint8_t start_rgb_led_b = 0x00;
+
+uint8_t stop_rgb_led_r = 0x00;
+uint8_t stop_rgb_led_g = 0x00;
+uint8_t stop_rgb_led_b = 0x00;
+
 
 void Board_Init( void )
 {

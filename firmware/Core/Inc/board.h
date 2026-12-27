@@ -57,6 +57,13 @@
 #define BOARD_AUTO_POWEROFF_CONFIRM       250UL 
 #define BOARD_AUTO_POWEROFF_TIMEOUT       30000UL
 
+extern uint8_t start_rgb_led_r;
+extern uint8_t start_rgb_led_g;
+extern uint8_t start_rgb_led_b;
+
+extern uint8_t stop_rgb_led_r;
+extern uint8_t stop_rgb_led_g;
+extern uint8_t stop_rgb_led_b;
 
 void Board_Init( void );
 void Board_Loop( void );
