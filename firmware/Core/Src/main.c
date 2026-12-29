@@ -62,8 +62,8 @@ static void MX_TIM2_Init(void);
 static void MX_TIM21_Init(void);
 static void MX_TIM22_Init(void);
 static void MX_USART1_UART_Init(void);
-static void MX_USB_PCD_Init(void);
 static void MX_TIM6_Init(void);
+static void MX_USB_PCD_Init(void);
 /* USER CODE BEGIN PFP */
 
 /* USER CODE END PFP */
@@ -106,8 +106,8 @@ int main(void)
   MX_TIM21_Init();
   MX_TIM22_Init();
   MX_USART1_UART_Init();
-  MX_USB_PCD_Init();
   MX_TIM6_Init();
+  MX_USB_PCD_Init();
   /* USER CODE BEGIN 2 */
   Board_Init();
   SK6805_Init();
