@@ -39,9 +39,12 @@
             "command": "STM32_Programmer_CLI",
             "args": 
             [
-                "-c port=SWD",
-                "-e all", 
-                "-d ./build/vsarm_firmware.bin 0x8000000",
+                "-c",
+                "port=SWD",
+                "-e",
+                "all", 
+                "-d",
+                "./build/vsarm_firmware.bin 0x8000000",
                 "-v",
                 "-hardRst",
                 "-run"

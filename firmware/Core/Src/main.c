@@ -82,6 +82,7 @@ int main(void)
 
   /* USER CODE BEGIN 1 */
   uint32_t blink_ms = 0x00;
+  uint8_t blink_on = 0x00;
   /* USER CODE END 1 */
 
   /* MCU Configuration--------------------------------------------------------*/
@@ -110,9 +111,12 @@ int main(void)
   MX_USB_PCD_Init();
   /* USER CODE BEGIN 2 */
   Board_Init();
-  SK6805_Init();
+  //SK6805_Init();
+  //SK6805_Refresh( 0x00 );
+  //POWER_RGBS_DISABLE;
 
-  SK6805_Refresh( 0x00 );
+  //SK6805_SetColor( 0, 255, 0, 0 );
+  //SK6805_Refresh( 0x00 );
 
   printf( "Address: %d\r\n", Board_GetConfigAddress() );
 
@@ -125,8 +129,20 @@ int main(void)
     // blink 
     if( HAL_GetTick() > blink_ms ) 
     {
-      blink_ms = HAL_GetTick() + 100;
-      LED_TOGGLE;
+      if( blink_on ) 
+      {
+        LED_ON;
+        blink_ms = HAL_GetTick() + 1;
+      }
+      else  
+      {
+        LED_OFF;
+        blink_ms = HAL_GetTick() + 1000;
+      }
+
+      blink_on = !blink_on;
+      START_RGB_R_ON;
+      STOP_RGB_R_ON;
     }
 
     Board_Loop();
@@ -461,7 +477,10 @@ static void MX_GPIO_Init(void)
   __HAL_RCC_GPIOB_CLK_ENABLE();
 
   /*Configure GPIO pin Output Level */
-  HAL_GPIO_WritePin(GPIOA, GPIO_PIN_5|GPIO_PIN_8|GPIO_PIN_15, GPIO_PIN_RESET);
+  HAL_GPIO_WritePin(GPIOA, GPIO_PIN_5, GPIO_PIN_SET);
+
+  /*Configure GPIO pin Output Level */
+  HAL_GPIO_WritePin(GPIOA, GPIO_PIN_8|GPIO_PIN_15, GPIO_PIN_RESET);
 
   /*Configure GPIO pin Output Level */
   HAL_GPIO_WritePin(GPIOB, GPIO_PIN_3|GPIO_PIN_4|GPIO_PIN_5|GPIO_PIN_6

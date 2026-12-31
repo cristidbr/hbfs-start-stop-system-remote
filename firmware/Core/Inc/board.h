@@ -100,4 +100,7 @@ void Board_Loop( void );
 void Board_PWMCycle( uint32_t count );
 uint8_t Board_GetConfigAddress( void );
 
+void Board_PowerHold_Enable( void );
+void Board_PowerHold_Disable( void );
+
 #endif

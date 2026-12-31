@@ -16,7 +16,8 @@ uint8_t stop_rgb_led_b = 0x00;
 void Board_Init( void )
 {
     // resample to confirm power up
-    POWER_HOLD_DISABLE;
+    Board_PowerHold_Enable();
+
     board_power_deactivated = 0x01;
     board_power_sample_ms = HAL_GetTick() + BOARD_AUTO_POWEROFF_CONFIRM;
 
@@ -42,7 +43,7 @@ void Board_Loop( void )
         // power off if no touch
         if( ! board_power_deactivated )
         {
-            POWER_HOLD_DISABLE;
+            Board_PowerHold_Disable();
 
             board_power_sample_ms = HAL_GetTick() + BOARD_AUTO_POWEROFF_CONFIRM;
             board_power_deactivated = 0x01;
@@ -50,7 +51,7 @@ void Board_Loop( void )
         // if not stopped enable hold  
         else 
         {
-            POWER_HOLD_ENABLE;
+            Board_PowerHold_Enable();
 
             board_power_sample_ms = HAL_GetTick() + BOARD_AUTO_POWEROFF_TIMEOUT;
             board_power_deactivated = 0x00;
@@ -88,4 +89,27 @@ uint8_t Board_GetConfigAddress( void )
         ( ADDRESS_B2_VALUE << 0x02 ) | 
         ( ADDRESS_B3_VALUE << 0x03 ) | 
         ( ADDRESS_B4_VALUE << 0x04 );
+}
+
+void Board_PowerHold_Enable( void )
+{
+    GPIO_InitTypeDef GPIO_InitStruct = {0};
+
+    POWER_HOLD_ENABLE;
+
+    GPIO_InitStruct.Pin = POWER_HOLD_PIN;
+    GPIO_InitStruct.Mode = GPIO_MODE_OUTPUT_PP;
+    GPIO_InitStruct.Pull = GPIO_NOPULL;
+    GPIO_InitStruct.Speed = GPIO_SPEED_FREQ_LOW;
+    HAL_GPIO_Init( POWER_HOLD_PORT, &GPIO_InitStruct );
+}
+
+void Board_PowerHold_Disable( void )
+{
+    GPIO_InitTypeDef GPIO_InitStruct = {0};
+
+    GPIO_InitStruct.Pin = POWER_HOLD_PIN;
+    GPIO_InitStruct.Mode = GPIO_MODE_INPUT;
+    GPIO_InitStruct.Pull = GPIO_NOPULL;
+    HAL_GPIO_Init( POWER_HOLD_PORT, &GPIO_InitStruct );
 }
