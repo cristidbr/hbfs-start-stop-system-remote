@@ -8,6 +8,8 @@ volatile uint32_t microdelay_tick = 0x00;
 
 void Microdelay_Init( void )
 {
+    HAL_TIM_Base_Start_IT( &MICRODELAY_TIM_INSTANCE );
+
     __HAL_TIM_ENABLE_IT( &MICRODELAY_TIM_INSTANCE, TIM_IT_UPDATE );
 }
 

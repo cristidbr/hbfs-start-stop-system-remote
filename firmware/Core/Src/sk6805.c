@@ -24,6 +24,8 @@ void SK6805_ConfigureTimer( void )
     __HAL_TIM_SET_COUNTER( &SK6805_TIM_INSTANCE, 0 );
 
     __HAL_TIM_SET_COMPARE( &SK6805_TIM_INSTANCE, SK6805_TIM_CHANNEL, 0x00 );
+
+    HAL_TIM_Base_Start_IT( &SK6805_TIM_INSTANCE );
 }
 
 void SK6805_SetColor( uint8_t index, uint8_t r, uint8_t g, uint8_t b )
@@ -70,6 +72,7 @@ void SK6805_IRQHandler( void )
 {
     if( sk6805_tx_complete )
     {
+        __HAL_TIM_DISABLE_IT( &SK6805_TIM_INSTANCE, TIM_IT_UPDATE );
         return ;
     }
 
