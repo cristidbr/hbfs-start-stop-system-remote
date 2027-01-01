@@ -6,8 +6,8 @@
 	(paper "A3")
 	(title_block
 		(title "HBFS Start Stop System Remote")
-		(date "29.XI.2026")
-		(rev "v0.9.0")
+		(date "01.I.2027")
+		(rev "v1.0.0")
 		(company "HBFS Robotics")
 	)
 	(lib_symbols
