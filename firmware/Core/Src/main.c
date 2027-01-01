@@ -146,13 +146,13 @@ int main(void)
 
     if( leds_state == 0x01 )
     {
-      SK6805_SetColor( 0, 128, 64, 0 );
+      SK6805_SetColor( 0, 0, 255, 128 );
       SK6805_SetColor( 1, 0, 255, 128 );
     }
     else
     {
-      SK6805_SetColor( 0, 255, 64, 0 );
-      SK6805_SetColor( 1, 255, 128, 128 );
+      SK6805_SetColor( 0, 255, 0, 0 );
+      SK6805_SetColor( 1, 255, 0, 0 );
     }
 
     SK6805_Refresh( 0x01 );
