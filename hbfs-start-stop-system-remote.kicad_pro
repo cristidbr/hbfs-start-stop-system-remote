@@ -682,7 +682,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "gerbers/v01_uncertified_test_gerbers/",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""

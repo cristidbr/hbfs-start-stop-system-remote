@@ -22437,7 +22437,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "87255790-da9c-40b7-bb56-657a3a6a562d")
-		(property "Reference" "D4"
+		(property "Reference" "D1"
 			(at 213.3987 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22586,7 +22586,7 @@
 		(instances
 			(project "hbfs-start-stop-system-remote"
 				(path "/93a3b8c3-481e-4fce-b934-c547866c05dc"
-					(reference "D4")
+					(reference "D1")
 					(unit 1)
 				)
 			)
